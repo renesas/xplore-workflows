@@ -12,7 +12,7 @@ jobs:
         uses: actions/checkout@v7
       - name: Get the script
         run: |
-          curl -sSL https://raw.githubusercontent.com/renesas/xplore/refs/heads/main/.github/scripts/validate-sbb-directory.sh -o validate-sbb-directory.sh
+          curl -sSL https://raw.githubusercontent.com/renesas/xplore-workflows/refs/heads/main/.github/scripts/validate-sbb-directory.sh -o validate-sbb-directory.sh
           chmod +x ./validate-sbb-directory.sh
       - name: Check file/directory structure of repo
         run: |
